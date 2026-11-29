@@ -1,0 +1,228 @@
+[
+  {
+    "scenario": "all-match",
+    "run_id": "b4533ab9-f1a7-4eee-8602-82db46db6d09",
+    "attempt_ids": [
+      "74eb4501-6919-4a4e-9196-a83fc9bfca2c"
+    ],
+    "fixture_verdict": "consistent_on_tested_inputs",
+    "fixture_coverage": {
+      "planned": 2,
+      "executed": 2,
+      "compared": 2,
+      "incomplete": 0
+    },
+    "completeness": "complete",
+    "real_compared": 0
+  },
+  {
+    "scenario": "mismatch-and-missing",
+    "run_id": "bcab440d-aef2-445c-a303-3ee44cb6a9b8",
+    "attempt_ids": [
+      "5cff4b69-5f0c-4b64-8996-47385c9f166e",
+      "004b595e-31e3-429d-910b-b1251a1aef8f"
+    ],
+    "fixture_verdict": "mismatch",
+    "fixture_coverage": {
+      "planned": 2,
+      "executed": 1,
+      "compared": 1,
+      "incomplete": 1
+    },
+    "completeness": "partial",
+    "real_compared": 0
+  },
+  {
+    "scenario": "static-only",
+    "run_id": "220011d1-f775-485c-b916-6d44d6ad7d6d",
+    "attempt_ids": [
+      "72f271bc-0396-44b3-bd09-48b8847cc5e4"
+    ],
+    "fixture_verdict": "not_evaluated",
+    "fixture_coverage": {
+      "planned": 0,
+      "executed": 0,
+      "compared": 0,
+      "incomplete": 0
+    },
+    "completeness": "complete",
+    "real_compared": 0
+  },
+  {
+    "scenario": "empty-plan",
+    "run_id": "823c739c-0462-4771-8e4d-68171ec3d72d",
+    "attempt_ids": [
+      "2cf2b775-7057-4627-b783-54a99d314044"
+    ],
+    "fixture_verdict": "inconclusive",
+    "fixture_coverage": {
+      "planned": 0,
+      "executed": 0,
+      "compared": 0,
+      "incomplete": 0
+    },
+    "completeness": "partial",
+    "real_compared": 0
+  },
+  {
+    "scenario": "missing-case",
+    "run_id": "e57a0007-5af0-4038-aff9-7677ff90990d",
+    "attempt_ids": [
+      "94d9b725-f7e6-45ec-85ef-1beea6796f2d"
+    ],
+    "fixture_verdict": "inconclusive",
+    "fixture_coverage": {
+      "planned": 2,
+      "executed": 1,
+      "compared": 1,
+      "incomplete": 1
+    },
+    "completeness": "partial",
+    "real_compared": 0
+  },
+  {
+    "scenario": "static-failure",
+    "run_id": "f5b428cd-73ac-43fd-9b4a-6ff31c922df0",
+    "attempt_ids": [
+      "52658a5e-a147-4462-a27b-7747fa7d59b3",
+      "34b57ebb-3d57-422b-baf0-ea7c52168a58"
+    ],
+    "fixture_verdict": "consistent_on_tested_inputs",
+    "fixture_coverage": {
+      "planned": 2,
+      "executed": 2,
+      "compared": 2,
+      "incomplete": 0
+    },
+    "completeness": "partial",
+    "real_compared": 0
+  },
+  {
+    "scenario": "timeout",
+    "run_id": "9b833c5c-1260-4342-88dc-52bbb280847d",
+    "attempt_ids": [
+      "2a2129e7-748e-4372-b8e4-347fac81d5c1"
+    ],
+    "fixture_verdict": "inconclusive",
+    "fixture_coverage": {
+      "planned": 2,
+      "executed": 2,
+      "compared": 0,
+      "incomplete": 2
+    },
+    "completeness": "partial",
+    "real_compared": 0
+  },
+  {
+    "scenario": "signal",
+    "run_id": "67419eb3-84a2-423c-8747-2adf0fecff42",
+    "attempt_ids": [
+      "0554ee4c-aabc-43c4-8969-a3c1dbd91baa"
+    ],
+    "fixture_verdict": "inconclusive",
+    "fixture_coverage": {
+      "planned": 2,
+      "executed": 2,
+      "compared": 0,
+      "incomplete": 2
+    },
+    "completeness": "partial",
+    "real_compared": 0
+  },
+  {
+    "scenario": "analyzer-error",
+    "run_id": "3465ab07-cca7-4e3e-b3b0-9c784bcb5095",
+    "attempt_ids": [
+      "2c018df9-1791-48ce-bdf3-3fc3cbfb4a06"
+    ],
+    "fixture_verdict": "inconclusive",
+    "fixture_coverage": {
+      "planned": 2,
+      "executed": 0,
+      "compared": 0,
+      "incomplete": 2
+    },
+    "completeness": "partial",
+    "real_compared": 0
+  },
+  {
+    "scenario": "output-truncated",
+    "run_id": "c0d99f65-a808-43a3-882e-cda4470e7121",
+    "attempt_ids": [
+      "73cc2540-b8a0-4069-a1fd-9370772f85c9"
+    ],
+    "fixture_verdict": "inconclusive",
+    "fixture_coverage": {
+      "planned": 2,
+      "executed": 2,
+      "compared": 0,
+      "incomplete": 2
+    },
+    "completeness": "partial",
+    "real_compared": 0
+  },
+  {
+    "scenario": "stderr-off",
+    "run_id": "9087bd70-638a-4a98-a6aa-d976e2807bdb",
+    "attempt_ids": [
+      "4b99e483-d55e-439c-aab2-e8e5748011a4"
+    ],
+    "fixture_verdict": "consistent_on_tested_inputs",
+    "fixture_coverage": {
+      "planned": 2,
+      "executed": 2,
+      "compared": 2,
+      "incomplete": 0
+    },
+    "completeness": "complete",
+    "real_compared": 0
+  },
+  {
+    "scenario": "stderr-on",
+    "run_id": "369c206c-2b07-4b32-88da-c64fb3fc08c4",
+    "attempt_ids": [
+      "1f84a0f4-960e-4da3-8e38-cd67eaa4ea18"
+    ],
+    "fixture_verdict": "mismatch",
+    "fixture_coverage": {
+      "planned": 2,
+      "executed": 2,
+      "compared": 2,
+      "incomplete": 0
+    },
+    "completeness": "complete",
+    "real_compared": 0
+  },
+  {
+    "scenario": "bad-binding",
+    "run_id": "7f40ac58-0956-4586-af57-5b95c255d000",
+    "attempt_ids": [
+      "efe64549-2282-4399-90c5-7ab82100fa52"
+    ],
+    "fixture_verdict": "inconclusive",
+    "fixture_coverage": {
+      "planned": 2,
+      "executed": 0,
+      "compared": 0,
+      "incomplete": 2
+    },
+    "completeness": "partial",
+    "real_compared": 0
+  },
+  {
+    "scenario": "unsupported",
+    "run_id": "43b83fd4-ce29-4d7a-9fcd-a1898a609e91",
+    "attempt_ids": [
+      "2c609320-08a4-41d5-a108-0a38298db1e1"
+    ],
+    "fixture_verdict": "inconclusive",
+    "fixture_coverage": {
+      "planned": 2,
+      "executed": 0,
+      "compared": 0,
+      "incomplete": 2
+    },
+    "completeness": "partial",
+    "real_compared": 0
+  }
+]
