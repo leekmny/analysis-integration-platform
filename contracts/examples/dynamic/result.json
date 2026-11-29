@@ -1,0 +1,88 @@
+{
+  "schema_version": "0.1.0",
+  "run_id": "example-run",
+  "attempt_id": "example-dynamic",
+  "module": "dynamic",
+  "mode": "fixture",
+  "targets": {
+    "original": {
+      "path": "inputs/original.txt",
+      "size": 29,
+      "sha256": "ec52604cadf1ec23d3304d6775e6f5d0e89a26867c44adc40e19a3c3005ed0e1"
+    },
+    "reconstruction": {
+      "path": "inputs/reconstruction.txt",
+      "size": 35,
+      "sha256": "3f0a36c6c0679d37465a8a61a120497800ab75e017fc73ccf5762c8a3fcb4e80"
+    }
+  },
+  "cases": [
+    {
+      "id": "echo",
+      "input": {
+        "path": "inputs/stdin.txt",
+        "size": 6,
+        "sha256": "5891b5b522d5df086d0ff0b110fbd9d21bb4fc7163af34d08286a2e846f6be03"
+      }
+    }
+  ],
+  "policy": {
+    "version": "0.1.0",
+    "compare_stderr": false
+  },
+  "settings": {
+    "scenario": "match"
+  },
+  "request_sha256": "870bb211fd2363c4ab61d0012da892e3932dc8f9927d28541f07ce2ce715a6e1",
+  "tool": {
+    "name": "contract-example",
+    "version": "0.1.0",
+    "subtools": {}
+  },
+  "environment": {
+    "runner": "synthetic"
+  },
+  "status": "completed",
+  "reason": null,
+  "static": null,
+  "observations": [
+    {
+      "id": "echo",
+      "original": {
+        "exit": {
+          "path": "evidence/original-exit.json",
+          "size": 92,
+          "sha256": "64e7b0bb76a5e0200330cf0c48f3720c0030fa7ba75ce9f8efa0e87fa0eb75be"
+        },
+        "stdout": {
+          "path": "evidence/original-stdout.txt",
+          "size": 6,
+          "sha256": "5891b5b522d5df086d0ff0b110fbd9d21bb4fc7163af34d08286a2e846f6be03"
+        },
+        "stderr": {
+          "path": "evidence/original-stderr.txt",
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "reconstruction": {
+        "exit": {
+          "path": "evidence/reconstruction-exit.json",
+          "size": 92,
+          "sha256": "64e7b0bb76a5e0200330cf0c48f3720c0030fa7ba75ce9f8efa0e87fa0eb75be"
+        },
+        "stdout": {
+          "path": "evidence/reconstruction-stdout.txt",
+          "size": 6,
+          "sha256": "5891b5b522d5df086d0ff0b110fbd9d21bb4fc7163af34d08286a2e846f6be03"
+        },
+        "stderr": {
+          "path": "evidence/reconstruction-stderr.txt",
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      }
+    }
+  ],
+  "provenance": "synthetic"
+}

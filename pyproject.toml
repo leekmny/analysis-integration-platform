@@ -1,0 +1,18 @@
+[project]
+name = "analysis-integration-platform"
+version = "0.1.0"
+description = "Evidence-backed integration of static and dynamic program comparisons"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115,<1",
+    "pydantic>=2.10,<3",
+    "uvicorn>=0.33,<1",
+    "jsonschema>=4.23,<5",
+]
+
+[dependency-groups]
+dev = ["pytest>=8,<10", "httpx2>=2,<3"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

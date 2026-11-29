@@ -1,0 +1,26 @@
+{
+  "static": {
+    "argv": ["/opt/aip/bin/team-static"],
+    "version": "REPLACE_WITH_ANALYZER_VERSION",
+    "settings": {"include_cfg": true}
+  },
+  "dynamic": {
+    "argv": ["/opt/aip/bin/team-isolated-runner"],
+    "version": "REPLACE_WITH_RUNNER_VERSION",
+    "verified_by": "",
+    "settings": {
+      "case_wall_ms": 2000,
+      "memory_bytes": 134217728,
+      "stdout_bytes": 1048576,
+      "stderr_bytes": 1048576
+    },
+    "isolation": {
+      "network_disabled": false,
+      "resource_limits": false,
+      "time_limit": false,
+      "output_limit": false,
+      "read_only_inputs": false,
+      "bounded_workspace": false
+    }
+  }
+}

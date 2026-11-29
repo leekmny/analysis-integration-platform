@@ -1,0 +1,49 @@
+name: Verify integration
+on: [push, pull_request, workflow_dispatch]
+
+permissions:
+  contents: read
+
+jobs:
+  integration:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      UV_PYTHON: "3.12"
+      AIP_DATA: ${{ github.workspace }}/.local/ci-data
+    steps:
+      - uses: actions/checkout@v6
+      - uses: astral-sh/setup-uv@v7
+        with:
+          version: "0.13.8"
+      - uses: actions/setup-node@v6
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: uv sync --locked
+      - run: uv run --locked python -m contracts.validate --examples
+      - run: uv run --locked pytest -q
+      - run: npm ci --prefix frontend
+      - run: npm run build --prefix frontend
+      - working-directory: frontend
+        run: npx playwright install --with-deps chromium
+      - name: Exercise the built UI against a separate worker
+        env:
+          UI_BASE_URL: http://127.0.0.1:8765
+        run: |
+          uv run --locked uvicorn backend.api:app --host 127.0.0.1 --port 8765 > /tmp/aip-api.log 2>&1 &
+          api_pid=$!
+          uv run --locked python -m backend.worker > /tmp/aip-worker.log 2>&1 &
+          worker_pid=$!
+          trap 'kill "$api_pid" "$worker_pid" 2>/dev/null || true' EXIT
+          curl --silent --fail --retry 15 --retry-all-errors --retry-delay 1 "$UI_BASE_URL/api/runs"
+          uv run --locked python examples/verify_fixture.py --base-url "$UI_BASE_URL" --output .local/fixture-verification
+          npm run test:e2e --prefix frontend
+      - name: Save fixture receipt and evidence bundle
+        uses: actions/upload-artifact@v7
+        with:
+          name: fixture-verification
+          path: .local/fixture-verification/
+          include-hidden-files: true
+          retention-days: 14

@@ -1,0 +1,16 @@
+.venv/
+.aip-data/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.sqlite*
+*.log
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+.hallmark/
+.playwright*/
+test-results/
+.local/

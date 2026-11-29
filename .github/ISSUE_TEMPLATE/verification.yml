@@ -1,0 +1,53 @@
+name: 검증 결과와 재검증
+description: 독립 기대값과 관측 결과를 대조하고 수정 전후의 근거를 기록합니다.
+title: "[검증] "
+body:
+  - type: textarea
+    id: versions
+    attributes:
+      label: 검증 커밋 및 환경
+      description: 커밋 SHA, OS·아키텍처, 모드(real/fixture), 모듈·하위 도구·비교 정책 버전
+    validations:
+      required: true
+  - type: textarea
+    id: identity
+    attributes:
+      label: 실행 식별 정보
+      description: run_id, attempt_id, 케이스 ID, 입력과 두 대상의 SHA-256
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 재현 명령 및 사전 조건
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 독립적으로 작성한 기대 결과와 근거
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 실제 결과 및 원시 근거
+      description: 항목별 관측, 원시 파일의 상대 경로·크기·SHA-256, 공유 가능한 보고서
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: 심각도
+      options:
+        - 판정 오류
+        - 실행 차단
+        - 일부 기능 영향
+        - 표시 또는 문서 문제
+    validations:
+      required: true
+  - type: textarea
+    id: retest
+    attributes:
+      label: 수정 후 확인한 커밋과 재검증 결과
+      description: 후속 커밋, run_id·attempt_id, 비교 결과 및 남은 문제. 최초 보고 시 미실시로 적습니다.

@@ -1,0 +1,10 @@
+{
+  "mode": "fixture",
+  "modules": ["static", "dynamic"],
+  "scenario": "mixed",
+  "compare_stderr": false,
+  "cases": [
+    {"id": "line", "data_base64": "NDIK"},
+    {"id": "empty-stdin", "data_base64": ""}
+  ]
+}

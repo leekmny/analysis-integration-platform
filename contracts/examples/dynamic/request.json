@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1.0",
+  "run_id": "example-run",
+  "attempt_id": "example-dynamic",
+  "module": "dynamic",
+  "mode": "fixture",
+  "targets": {
+    "original": {
+      "path": "inputs/original.txt",
+      "size": 29,
+      "sha256": "ec52604cadf1ec23d3304d6775e6f5d0e89a26867c44adc40e19a3c3005ed0e1"
+    },
+    "reconstruction": {
+      "path": "inputs/reconstruction.txt",
+      "size": 35,
+      "sha256": "3f0a36c6c0679d37465a8a61a120497800ab75e017fc73ccf5762c8a3fcb4e80"
+    }
+  },
+  "cases": [
+    {
+      "id": "echo",
+      "input": {
+        "path": "inputs/stdin.txt",
+        "size": 6,
+        "sha256": "5891b5b522d5df086d0ff0b110fbd9d21bb4fc7163af34d08286a2e846f6be03"
+      }
+    }
+  ],
+  "policy": {
+    "version": "0.1.0",
+    "compare_stderr": false
+  },
+  "settings": {
+    "scenario": "match"
+  }
+}
